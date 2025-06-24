@@ -1,0 +1,10 @@
+.coupon {
+    display: flex;
+    justify-content: center;
+    padding-top: 23px;
+}
+
+.coupon img{
+    width: 93vw;
+    margin: 0px;
+}

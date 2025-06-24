@@ -1,0 +1,40 @@
+.t {
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.t img {
+    width: 46.5vw;
+    margin: 0px;
+} 
+
+.t2 {
+    display: flex;
+    justify-content: center;
+}
+
+.t2 img {
+    width: 31vw;
+    margin: 0px;
+}
+
+.t3 {
+    display: flex;
+    justify-content: center;
+}
+
+.t3 img {
+    width: 93vw;
+    margin: 0px;
+}
+
+.t4 {
+    display: flex;
+    justify-content: center;
+}
+
+.t4 img {
+    width: 46.5vw;
+    margin: 0px;
+}

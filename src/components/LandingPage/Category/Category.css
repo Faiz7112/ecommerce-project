@@ -1,0 +1,23 @@
+.c1{
+    display: flex;
+    justify-content: center;
+}
+
+.c1 img{
+    width: 200vh;
+    margin: 0px;
+}
+
+.c2{
+    display: flex;
+    justify-content: center;
+    padding: 0px 50px;
+}
+
+.c2 img{
+    height: 40vh;
+    width: 40vh;
+    padding: 0px;
+    margin: 0px;
+    overflow: auto;
+}

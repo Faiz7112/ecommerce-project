@@ -1,0 +1,211 @@
+.footer {
+    background: #fafbfc;
+    margin: 0px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    padding-left: 150px;
+    padding-right: 150px;
+    height: 1000px;
+    width: 100%;
+}
+
+.column-one {
+    padding-right: 60px;
+}
+
+.column-two {
+    padding-right: 20px;
+}
+
+.online-shopping {
+    padding-bottom: 10px;
+}
+
+.heading-one{
+    font-weight: 500;
+    padding-bottom: 15px;
+    font-size: 12px;
+}
+
+.heading-two {
+    font-weight: 500;
+    padding-bottom: 6px;
+    font-size: 12px;
+}
+
+.heading-three {
+    font-weight: 500;
+    padding-bottom: 15px;
+    font-size: 12px;
+}
+
+.nene {
+    list-style: none;
+    font-weight: 200;
+    font-size: 12px;
+}
+
+.app-buttons{
+    display: flex;
+    padding-bottom: 25px;
+}
+
+.app-img{
+    height: 6vh;
+    width: 18vh;
+}
+
+.app-icons{
+    display: flex;
+}
+
+.icon-img{
+    height: 3vh;
+    width: 3vh;
+}
+
+.icon-img-youtube{
+    height: 3vh;
+    width: 4vh;
+}
+
+.genuine {
+    display: flex;
+    font-size: 15px;
+    padding-bottom: 30px;
+}
+
+.genuine .mini {
+    font-weight: 600;
+}
+
+.genuine p {
+    font-weight: 200;
+}
+
+.column-four {
+    padding-left: 80px;
+}
+
+.return {
+    display: flex;
+    font-size: 15px;
+}
+
+.return .mini {
+    font-weight: 600;
+}
+
+.return p {
+    font-weight: 200;
+}
+
+.oret-icon {
+    height: 7vh;
+    width: 8vh;
+}
+
+.level-zero {
+    display: flex;
+    padding-bottom: 25px;
+}
+
+.posearch{
+    font-weight: 500;
+    padding-bottom: 10px;
+    font-size: 12px; 
+}
+
+.searches {
+    padding-bottom: 35px;
+}
+
+.brick {
+    text-decoration: none;
+    color: black;
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+
+}
+
+.lower{
+    display: flex;
+    padding-bottom: 25px;
+}
+
+.lower p{
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+}
+
+.case {
+    padding-right: 300px;
+}
+
+.contact{
+    text-decoration: none;
+    color:blue;
+    font-weight: 500;
+}
+
+.wmyn{
+    padding-right: 340px;
+}
+
+.flip{
+    text-decoration: none;
+    color: black;
+}
+
+.registered{
+    font-weight: 500;
+    padding-bottom: 10px;
+    padding-top: 25px;
+    font-size: 12px; 
+}
+
+.group {
+    display: flex;
+}
+
+.add p {
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+}
+
+.tele {
+    padding-left: 700px;
+    padding-top: 72px;
+}
+
+.tele p {
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+}
+
+.phno{
+    text-decoration: none;
+    color:blue;
+    font-weight: 500;
+}
+
+.group {
+    padding-bottom: 25px;
+}
+
+.online-shopping2{
+    font-weight: 500;
+    padding-bottom: 5px;
+    padding-top: 25px;
+    font-size: 12px; 
+}
+
+.opara{
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+}
