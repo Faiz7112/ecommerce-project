@@ -25,9 +25,6 @@ function TopSection () {
         <div className = 't3'>
             <img src = "./public/Assets/Banners/OMG_Deals_Heading.webp"></img>
         </div>
-        <div className = 't3'>
-            <img src="./public/Assets/Banners/ShopByCategoryHeading.webp"></img>
-        </div>
         </>
     );
 }

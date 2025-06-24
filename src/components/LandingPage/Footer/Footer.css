@@ -5,7 +5,7 @@
     padding-bottom: 40px;
     padding-left: 150px;
     padding-right: 150px;
-    height: 1000px;
+    height: 3050px;
     width: 100%;
 }
 
@@ -19,6 +19,9 @@
 
 .online-shopping {
     padding-bottom: 10px;
+    font-weight: 500;
+    padding-bottom: 15px;
+    font-size: 12px;
 }
 
 .heading-one{
@@ -208,4 +211,86 @@
     font-weight: 200;
     font-size: 12px;
     padding-left: 0px;
+}
+
+.opara2{
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-bottom: 20px;
+}
+
+.preci {
+    list-style: none;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.primer{
+    font-weight: 500;
+    padding-bottom: 15px;
+    font-size: 12px;
+}
+
+.lete{
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-bottom: 10px;
+}
+
+.online-shopping3 {
+    padding-bottom: 10px;
+    font-weight: 500;
+    padding-bottom: 5px;
+    font-size: 12px;
+}
+
+.opara3 {
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-bottom: 20px;
+}
+
+.opara4 {
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-bottom: 10px;
+}
+
+.bosspara5{
+    padding-left: 35px;
+}
+
+.opara5 {
+    font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-bottom: 10px;
+}
+
+.preci2 {
+    list-style: none;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.inbetween{
+    padding-top: 10px;
+}
+
+.intop{
+    padding-top: 10px;
+}
+
+.opara6{
+    font-weight: 200;
+    font-size: 12px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-bottom: 10px;
 }

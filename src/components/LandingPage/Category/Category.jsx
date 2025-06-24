@@ -3,6 +3,9 @@ import './Category.css'
 function Category() {
     return (
         <>
+            <div className='t3'>
+                <img src="./public/Assets/Banners/ShopByCategoryHeading.webp"></img>
+            </div>
             <div className='c2'>
                 <img src="./public/Assets/Category-Section/cat01.webp"></img>
                 <img src="./public/Assets/Category-Section/cat02.webp"></img>
