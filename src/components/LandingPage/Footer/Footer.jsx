@@ -53,27 +53,27 @@ export default function Footer() {
                             <div className="experience">
                                 <p class="heading-one">EXPERIENCE MYNTRA APP ON MOBILE</p>
                                 <div className="app-buttons">
-                                    <img class="app-img" src="./public/Assets/Bottom-Section/GooglePlay.png" alt="" />
-                                    <img class="app-img" src="./public/Assets/Bottom-Section/AppStore.png" alt="" />
+                                    <img class="app-img" src="/Assets/Bottom-Section/GooglePlay.png" alt="" />
+                                    <img class="app-img" src="/Assets/Bottom-Section/AppStore.png" alt="" />
                                 </div>
                             </div>
                             <div className="keep">
                                 <p class="heading-one">KEEP IN TOUCH</p>
                                 <div className="app-icons">
-                                    <img class="icon-img" src="./public/Assets/Bottom-Section/Facebook.png" alt="" />
-                                    <img class="icon-img" src="./public/Assets/Bottom-Section/Twitter.png" alt="" />
-                                    <img class="icon-img-youtube" src="./public/Assets/Bottom-Section/youtube.png" alt="" />
-                                    <img class="icon-img" src="./public/Assets/Bottom-Section/Instagram.png" alt="" />
+                                    <img class="icon-img" src="/Assets/Bottom-Section/Facebook.png" alt="" />
+                                    <img class="icon-img" src="/Assets/Bottom-Section/Twitter.png" alt="" />
+                                    <img class="icon-img-youtube" src="/Assets/Bottom-Section/youtube.png" alt="" />
+                                    <img class="icon-img" src="/Assets/Bottom-Section/Instagram.png" alt="" />
                                 </div>
                             </div>
                         </div>
                         <div className="column-four">
                             <div className="genuine">
-                                <img class="oret-icon" src="./public/Assets/Bottom-Section/Original.png" alt="" />
+                                <img class="oret-icon" src="/Assets/Bottom-Section/Original.png" alt="" />
                                 <p><span class="mini">100% ORIGINAL</span> guarantee for all products at myntra.com</p>
                             </div>
                             <div className="return">
-                                <img class="oret-icon" src="./public/Assets/Bottom-Section/Sign_14.png" alt="" />
+                                <img class="oret-icon" src="/Assets/Bottom-Section/Sign_14.png" alt="" />
                                 <p><span class="mini">Return within 14 days</span> of receiving your order</p>
                             </div>
                         </div>

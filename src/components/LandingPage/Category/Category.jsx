@@ -31,7 +31,7 @@ function Category() {
     <>
       <div className="t3">
         <img
-          src="./public/Assets/Banners/ShopByCategoryHeading.webp"
+          src="/Assets/Banners/ShopByCategoryHeading.webp"
           alt="Shop By Category"
         />
       </div>
@@ -56,7 +56,7 @@ function Category() {
 
       <div className="coupon">
         <img
-          src="./public/Assets/Banners/MoreKnockOutOffers.webp"
+          src="/Assets/Banners/MoreKnockOutOffers.webp"
           alt="More KnockOut Offers"
         />
       </div>

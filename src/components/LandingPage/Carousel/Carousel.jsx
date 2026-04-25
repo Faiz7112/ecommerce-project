@@ -85,7 +85,7 @@ const Carousel = () => {
       aria-roledescription="carousel"
     >
       <div className='t3'>
-        <img src="./public/Assets/Banners/OMG_Deals_Heading.webp"></img>
+        <img src="/Assets/Banners/OMG_Deals_Heading.webp"></img>
       </div>
       <div className="carousel-wrapper">
         <button
