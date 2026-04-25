@@ -8,3 +8,27 @@
     width: 93vw;
     margin: 0px;
 }
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) and (min-width: 768px) {
+    .coupon {
+        padding-top: 20px;
+    }
+
+    .coupon img {
+        width: 90vw;
+    }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+    .coupon {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 15px;
+    }
+
+    .coupon img {
+        width: 95vw;
+    }
+}

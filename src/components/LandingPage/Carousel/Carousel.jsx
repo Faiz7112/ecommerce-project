@@ -1,165 +1,41 @@
 import React, { useState, useEffect } from 'react';
+import axios from 'axios';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import './Carousel.css';
 
-const carouselData = [
-  // Section 1 - 5 cards
-  {
-    id: 1,
-    image: '/Assets/Carousel-Section/Slide1_img1.webp',
-    brands: ['GANT', 'MANGO MAN'],
-    discount: 'Min. 55% Off',
-    title: 'Modern Poise'
-  },
-  {
-    id: 2,
-    image: '/Assets/Carousel-Section/Slide1_img2.webp',
-    brands: ['TIGC THE INDIAN GARAGE', 'HIGHLANDER'],
-    discount: 'Min. 75% Off',
-    title: 'Easy Fashion'
-  },
-  {
-    id: 3,
-    image: '/Assets/Carousel-Section/Slide1_img3.webp',
-    brands: ['LOUIS PHILIPPE', 'BLACKBERRYS'],
-    discount: 'MIN. 55% OFF',
-    title: 'Style That Means Business'
-  },
-  {
-    id: 4,
-    image: '/Assets/Carousel-Section/Slide1_img4.webp',
-    brands: ['Lompers', 'anouk'],
-    discount: 'Under ₹999',
-    title: 'Kurta & Kurta Sets'
-  },
-  {
-    id: 5,
-    image: '/Assets/Carousel-Section/Slide1_img5.webp',
-    brands: ['ADIDAS', 'ASICS'],
-    discount: 'Min. 50% Off',
-    title: 'The Sports Edit'
-  },
-  // Section 2 - 5 cards
-  {
-    id: 6,
-    image: '/Assets/Carousel-Section/Slide2_img1.webp',
-    brands: ['PURVAJA', 'OXC AAYU'],
-    discount: 'Under ₹799',
-    title: 'Dazzling Dresses'
-  },
-  {
-    id: 7,
-    image: '/Assets/Carousel-Section/Slide2_img2.webp',
-    brands: ['LEVI\'S', 'MARKS & SPENCER'],
-    discount: 'Min. 50% Off',
-    title: 'Classy Styles'
-  },
-  {
-    id: 8,
-    image: '/Assets/Carousel-Section/Slide2_img3.webp',
-    brands: ['varanga', 'VISHUDH'],
-    discount: 'Min. 70% Off',
-    title: 'Traditional Styles'
-  },
-  {
-    id: 9,
-    image: '/Assets/Carousel-Section/Slide2_img4.webp',
-    brands: ['Libas', 'indo era'],
-    discount: 'Min. 70% Off',
-    title: 'Refined Ethnic'
-  },
-  {
-    id: 10,
-    image: '/Assets/Carousel-Section/Slide2_img5.webp',
-    brands: ['MARKS & SPENCER', 'Triumph'],
-    discount: 'Min. 50% Off',
-    title: 'Gentle Lingerie'
-  },
-  // Section 3 - 5 cards
-  {
-    id: 11,
-    image: '/Assets/Carousel-Section/Slide3_img1.webp',
-    brands: ['LOUIS PHILIPPE', 'MOCHI'],
-    discount: 'Min. 50% Off',
-    title: 'Formal Footwear'
-  },
-  {
-    id: 12,
-    image: '/Assets/Carousel-Section/Slide3_img2.webp',
-    brands: ['U.S. POLO ASSN.', 'JACK&JONES'],
-    discount: 'Min. 50% Off',
-    title: 'Cool Sneakers'
-  },
-  {
-    id: 13,
-    image: '/Assets/Carousel-Section/Slide3_img3.webp',
-    brands: ['TITAN', 'CASIO'],
-    discount: '20-50% Off',
-    title: 'Timeless Watches'
-  },
-  {
-    id: 14,
-    image: '/Assets/Carousel-Section/Slide3_img4.webp',
-    brands: ['FOSSIL', 'MICHAEL KORS'],
-    discount: 'Min. 30% Off',
-    title: 'Luxury Watches'
-  },
-  {
-    id: 15,
-    image: '/Assets/Carousel-Section/Slide3_img5.webp',
-    brands: ['DOT & KEY'],
-    discount: 'Flat 25% Off',
-    title: 'Effective Skincare'
-  },
-  // Section 4 - 5 cards
-  {
-    id: 16,
-    image: '/Assets/Carousel-Section/Slide4_img1.webp',
-    brands: ['CONVERSE', 'FILA'],
-    discount: 'Up To 60% Off',
-    title: 'Active Edge'
-  },
-  {
-    id: 17,
-    image: '/Assets/Carousel-Section/Slide4_img2.webp',
-    brands: ['adidas', 'PUMA'],
-    discount: 'Min. 55% Off',
-    title: 'Iconic Mini Styles'
-  },
-  {
-    id: 18,
-    image: '/Assets/Carousel-Section/Slide4_img3.webp',
-    brands: ['myTRIDENT', 'Bombay Dyeing'],
-    discount: 'Min. 70% Off',
-    title: 'Soft Bedsheet Sets'
-  },
-  {
-    id: 19,
-    image: '/Assets/Carousel-Section/Slide4_img4.webp',
-    brands: ['U.S. POLO ASSN', 'LAVIE LUXE'],
-    discount: 'Upto 50% Off',
-    title: 'Innovative Handbags'
-  },
-  {
-    id: 20,
-    image: '/Assets/Carousel-Section/Slide4_img5.webp',
-    brands: ['deconstruct'],
-    discount: 'FLat 50% Off',
-    title: 'Science-Backed Skincare'
-  }
-];
-
 const Carousel = () => {
+  const [carouselData, setCarouselData] = useState([]);
   const [currentSection, setCurrentSection] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
   const [isTransitioning, setIsTransitioning] = useState(false);
-  const totalSections = 4;
+
   const cardsPerSection = 5;
+
+  // Total sections depend on the number of items fetched
+  const totalSections = Math.ceil(carouselData.length / cardsPerSection);
+
+  // Fetch deals data from your paginated API
+  useEffect(() => {
+    const fetchCarouselData = async () => {
+      try {
+        const response = await axios.get(
+          'https://ecomm-backend-latest-syi6.onrender.com/deals?size=20&page=0'
+        );
+        if (response.data && response.data.content) {
+          setCarouselData(response.data.content);
+        }
+      } catch (error) {
+        console.error('Error fetching carousel data:', error);
+      }
+    };
+
+    fetchCarouselData();
+  }, []);
 
   const nextSection = () => {
     if (isTransitioning) return;
     setIsTransitioning(true);
-    setCurrentSection((prevSection) => 
+    setCurrentSection((prevSection) =>
       prevSection === totalSections - 1 ? 0 : prevSection + 1
     );
     setTimeout(() => setIsTransitioning(false), 800);
@@ -168,16 +44,16 @@ const Carousel = () => {
   const prevSection = () => {
     if (isTransitioning) return;
     setIsTransitioning(true);
-    setCurrentSection((prevSection) => 
+    setCurrentSection((prevSection) =>
       prevSection === 0 ? totalSections - 1 : prevSection - 1
     );
     setTimeout(() => setIsTransitioning(false), 800);
   };
 
-  const goToSection = (sectionIndex) => {
-    if (isTransitioning || sectionIndex === currentSection) return;
+  const goToSection = (index) => {
+    if (isTransitioning || index === currentSection) return;
     setIsTransitioning(true);
-    setCurrentSection(sectionIndex);
+    setCurrentSection(index);
     setTimeout(() => setIsTransitioning(false), 800);
   };
 
@@ -194,17 +70,25 @@ const Carousel = () => {
   const handleMouseEnter = () => setIsAutoPlaying(false);
   const handleMouseLeave = () => setIsAutoPlaying(true);
 
-  // Get cards for current section
   const getCurrentSectionCards = () => {
     const startIndex = currentSection * cardsPerSection;
     return carouselData.slice(startIndex, startIndex + cardsPerSection);
   };
 
   return (
-    <div className="carousel-container" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
-      {/* Carousel */}
+
+    <div
+      className="carousel-container"
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+      role="region"
+      aria-roledescription="carousel"
+    >
+      <div className='t3'>
+        <img src="./public/Assets/Banners/OMG_Deals_Heading.webp"></img>
+      </div>
       <div className="carousel-wrapper">
-        <button 
+        <button
           className="carousel-button carousel-button-prev"
           onClick={prevSection}
           disabled={isTransitioning}
@@ -216,28 +100,25 @@ const Carousel = () => {
         <div className="carousel-track">
           <div className="carousel-slides">
             {getCurrentSectionCards().map((item) => (
-              <div key={item.id} className="carousel-slide">
+              <div key={item.dealId} className="carousel-slide">
                 <div className="card">
                   <div className="card-image-container">
-                    <img 
-                      src={item.image} 
-                      alt={item.title}
+                    <img
+                      src={item.imageUrl}
+                      alt={item.subHeading}
                       className="card-image"
+                      loading="lazy"
                     />
                   </div>
-                  
+
                   <div className="card-brands">
-                    {item.brands.map((brand, index) => (
-                      <span key={index} className="brand-name">
-                        {brand}
-                      </span>
-                    ))}
+                    <span className="brand-name">{item.dealName}</span>
                     <span className="more-text">& More</span>
                   </div>
 
                   <div className="card-content">
-                    <div className="discount-text">{item.discount}</div>
-                    <div className="card-title">{item.title}</div>
+                    <div className="discount-text">{item.heading}</div>
+                    <div className="card-title">{item.subHeading}</div>
                   </div>
                 </div>
               </div>
@@ -245,7 +126,7 @@ const Carousel = () => {
           </div>
         </div>
 
-        <button 
+        <button
           className="carousel-button carousel-button-next"
           onClick={nextSection}
           disabled={isTransitioning}
@@ -255,7 +136,6 @@ const Carousel = () => {
         </button>
       </div>
 
-      {/* Dots Indicator - Only 4 dots for 4 sections */}
       <div className="carousel-dots">
         {Array.from({ length: totalSections }, (_, index) => (
           <button

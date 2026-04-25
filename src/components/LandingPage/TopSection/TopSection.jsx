@@ -18,13 +18,6 @@ function TopSection () {
         <div className = 't3'>
             <img src = "./public/Assets/Banners/CouponCentral.webp"></img>
         </div>
-        <div className = 't4'>
-            <img src = "./public/Assets/Banners/Offer01.webp"></img>
-            <img src = "./public/Assets/Banners/Offer02.webp"></img>
-        </div>
-        <div className = 't3'>
-            <img src = "./public/Assets/Banners/OMG_Deals_Heading.webp"></img>
-        </div>
         </>
     );
 }

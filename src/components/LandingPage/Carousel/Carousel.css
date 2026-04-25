@@ -349,3 +349,13 @@
     animation: none;
   }
 }
+
+.t3 {
+    display: flex;
+    justify-content: center;
+}
+
+.t3 img {
+    width: 93vw;
+    margin: 0px;
+}

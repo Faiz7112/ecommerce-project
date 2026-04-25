@@ -1,11 +1,8 @@
 .footer {
     background: #fafbfc;
     margin: 0px;
-    padding-top: 30px;
-    padding-bottom: 40px;
-    padding-left: 150px;
-    padding-right: 150px;
-    height: 3050px;
+    padding: 30px 150px 40px 150px;
+    height: auto; /* Changed from fixed 3050px to auto for better scalability */
     width: 100%;
 }
 
@@ -17,29 +14,20 @@
     padding-right: 20px;
 }
 
-.online-shopping {
+.online-shopping,
+.heading-one,
+.heading-two,
+.heading-three,
+.online-shopping2,
+.online-shopping3,
+.primer {
+    font-weight: 500;
+    font-size: 12px;
     padding-bottom: 10px;
-    font-weight: 500;
-    padding-bottom: 15px;
-    font-size: 12px;
-}
-
-.heading-one{
-    font-weight: 500;
-    padding-bottom: 15px;
-    font-size: 12px;
 }
 
 .heading-two {
-    font-weight: 500;
     padding-bottom: 6px;
-    font-size: 12px;
-}
-
-.heading-three {
-    font-weight: 500;
-    padding-bottom: 15px;
-    font-size: 12px;
 }
 
 .nene {
@@ -48,59 +36,65 @@
     font-size: 12px;
 }
 
-.app-buttons{
+.app-buttons {
     display: flex;
     padding-bottom: 25px;
 }
 
-.app-img{
+.app-img {
     height: 6vh;
     width: 18vh;
 }
 
-.app-icons{
+.app-icons {
     display: flex;
 }
 
-.icon-img{
+.icon-img {
     height: 3vh;
     width: 3vh;
 }
 
-.icon-img-youtube{
+.icon-img-youtube {
     height: 3vh;
     width: 4vh;
 }
 
-.genuine {
+.genuine,
+.return,
+.level-zero,
+.lower,
+.group {
     display: flex;
+    padding-bottom: 25px;
     font-size: 15px;
-    padding-bottom: 30px;
 }
 
-.genuine .mini {
+.genuine .mini,
+.return .mini,
+.registered {
     font-weight: 600;
 }
 
-.genuine p {
+.genuine p,
+.return p,
+.lower p,
+.add p,
+.tele p,
+.opara,
+.opara2,
+.opara3,
+.opara4,
+.opara5,
+.opara6,
+.lete {
     font-weight: 200;
+    font-size: 12px;
+    padding-left: 0px;
 }
 
 .column-four {
     padding-left: 80px;
-}
-
-.return {
-    display: flex;
-    font-size: 15px;
-}
-
-.return .mini {
-    font-weight: 600;
-}
-
-.return p {
-    font-weight: 200;
 }
 
 .oret-icon {
@@ -108,15 +102,10 @@
     width: 8vh;
 }
 
-.level-zero {
-    display: flex;
-    padding-bottom: 25px;
-}
-
-.posearch{
+.posearch {
     font-weight: 500;
     padding-bottom: 10px;
-    font-size: 12px; 
+    font-size: 12px;
 }
 
 .searches {
@@ -128,55 +117,32 @@
     color: black;
     font-weight: 200;
     font-size: 12px;
-    padding-left: 0px;
-
-}
-
-.lower{
-    display: flex;
-    padding-bottom: 25px;
-}
-
-.lower p{
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
 }
 
 .case {
     padding-right: 300px;
 }
 
-.contact{
+.contact,
+.phno {
     text-decoration: none;
-    color:blue;
+    color: blue;
     font-weight: 500;
 }
 
-.wmyn{
+.wmyn {
     padding-right: 340px;
 }
 
-.flip{
+.flip {
     text-decoration: none;
     color: black;
 }
 
-.registered{
-    font-weight: 500;
-    padding-bottom: 10px;
+.registered {
     padding-top: 25px;
-    font-size: 12px; 
-}
-
-.group {
-    display: flex;
-}
-
-.add p {
-    font-weight: 200;
+    padding-bottom: 10px;
     font-size: 12px;
-    padding-left: 0px;
 }
 
 .tele {
@@ -184,113 +150,128 @@
     padding-top: 72px;
 }
 
-.tele p {
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-}
-
-.phno{
-    text-decoration: none;
-    color:blue;
-    font-weight: 500;
-}
-
-.group {
-    padding-bottom: 25px;
-}
-
-.online-shopping2{
-    font-weight: 500;
-    padding-bottom: 5px;
-    padding-top: 25px;
-    font-size: 12px; 
-}
-
-.opara{
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-}
-
-.opara2{
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-    padding-bottom: 20px;
-}
-
-.preci {
+.preci,
+.preci2 {
     list-style: none;
-    padding-left: 40px;
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding: 20px 0 20px 40px;
 }
 
-.primer{
-    font-weight: 500;
-    padding-bottom: 15px;
-    font-size: 12px;
-}
-
-.lete{
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-    padding-bottom: 10px;
-}
-
-.online-shopping3 {
-    padding-bottom: 10px;
-    font-weight: 500;
-    padding-bottom: 5px;
-    font-size: 12px;
-}
-
-.opara3 {
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-    padding-bottom: 20px;
-}
-
-.opara4 {
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-    padding-bottom: 10px;
-}
-
-.bosspara5{
+.bosspara5 {
     padding-left: 35px;
 }
 
-.opara5 {
-    font-weight: 200;
-    font-size: 12px;
-    padding-left: 0px;
-    padding-bottom: 10px;
-}
-
-.preci2 {
-    list-style: none;
-    padding-left: 40px;
-    padding-top: 20px;
-    padding-bottom: 20px;
-}
-
-.inbetween{
+.inbetween,
+.intop {
     padding-top: 10px;
 }
 
-.intop{
-    padding-top: 10px;
+
+/* === Tablet Screens (768px - 1024px) === */
+@media (max-width: 1024px) {
+    .footer {
+        padding: 30px 40px 40px 40px;
+    }
+
+    .column-one,
+    .column-two,
+    .column-four {
+        padding-right: 20px;
+        padding-left: 0;
+    }
+
+    .app-buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .case,
+    .wmyn,
+    .tele {
+        padding-right: 0;
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .group,
+    .lower,
+    .genuine,
+    .return {
+        flex-wrap: wrap;
+    }
+
+    .tele {
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .oret-icon {
+        height: 6vh;
+        width: 7vh;
+    }
 }
 
-.opara6{
-    font-weight: 200;
-    font-size: 12px;
-    padding-top: 0px;
-    padding-left: 0px;
-    padding-bottom: 10px;
+
+/* === Mobile Screens (max-width: 767px) === */
+@media (max-width: 767px) {
+    .footer {
+        padding: 20px;
+    }
+
+    .column-one,
+    .column-two,
+    .column-four {
+        padding-right: 0px;
+        padding-left: 0px;
+    }
+
+    .app-buttons,
+    .app-icons,
+    .group,
+    .lower,
+    .genuine,
+    .return,
+    .level-zero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .app-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .icon-img,
+    .icon-img-youtube {
+        height: 20px;
+        width: 20px;
+    }
+
+    .case,
+    .wmyn,
+    .tele {
+        padding: 0;
+    }
+
+    .tele {
+        padding-top: 20px;
+    }
+
+    .oret-icon {
+        height: 40px;
+        width: 45px;
+    }
+
+    .preci,
+    .preci2 {
+        padding-left: 0px;
+    }
+
+    .bosspara5 {
+        padding-left: 0px;
+    }
+
+    .inbetween,
+    .intop {
+        padding-top: 10px;
+    }
 }
